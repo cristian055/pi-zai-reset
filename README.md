@@ -7,12 +7,31 @@ before spending a reset, so a reset is never lost by accident.
 
 ## Install
 
+Install directly from GitHub — no clone required:
+
 ```bash
-pi install /path/to/zai-reset   # add to your Pi configuration
-pi -e /path/to/zai-reset        # try it once without installing
+pi install git:github.com/cristian055/pi-zai-reset   # add to your Pi configuration
+pi -e git:github.com/cristian055/pi-zai-reset        # or try it once without installing
 ```
 
+After installing in an active Pi session, run `/reload` (or restart Pi) to pick up the
+commands. Pi keeps the git package fetched and up to date on later starts and reloads.
+
 Runs on the Node version Pi itself runs on. The package has no runtime dependencies.
+
+### From a local checkout (development only)
+
+Only needed when you work on the source. Point Pi at the directory instead of the
+GitHub source:
+
+```bash
+pi install ./pi-zai-reset         # add to your Pi configuration
+pi install /path/to/pi-zai-reset  # same, with an absolute path
+pi -e ./pi-zai-reset              # try it once without installing
+```
+
+A local package is loaded from the resolved path without copying, so edits are picked up
+after `/reload`.
 
 ## Commands
 
