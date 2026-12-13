@@ -1,0 +1,21 @@
+{
+  "name": "pi-zai-reset",
+  "version": "0.1.0",
+  "description": "Pi extension for Z.ai (GLM Coding Plan) quota reset checks, login and resets",
+  "type": "module",
+  "keywords": [
+    "pi-package"
+  ],
+  "license": "MIT",
+  "pi": {
+    "extensions": [
+      "./extensions/zai-reset.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.ts"
+  }
+}
